@@ -18,7 +18,7 @@ This class represents a simple "Monom" of shape a * x^b, a is a real number and 
 - The Minuc_x_Case method: sets the monom power to 1 and the coefficient to -1.
 - The Plus_x_Case method: sets the monom power to 1 and the coefficient to 1.
 
-### 2. The Polynom Class:
+# 2. The Polynom Class:
 This class represents a Polynom with add, multiply functionality, it also support the following:
 1. Riemann's Integral.
 2. Finding a numerical value between two values (currently support root only f(x)=0).
