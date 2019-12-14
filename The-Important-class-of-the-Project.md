@@ -32,4 +32,5 @@ This class represents a Polynom with add, multiply functionality, it also suppor
 If some monom no have another monom with the same power the method add this monom to the polynom like as is.
 - The add(Monom m1) method:is make addition of monom to polynom with the method add of the Monom class , if the monom have another monom at the polynom with the same power it merge them and if not , add him to the polynom as is.
 If it the ZERO monom,is not make anything.
-- The substract(Polynom_able p1) method: 
+- The substract(Polynom_able p1) method: is make subtracting of polynom from polynom, if the polynoms are equal it's returns the ZERO polynom, in other case it will separate the polynoms to monoms with iterator and if there have to monoms with the same power it will subtruct one from another.
+- The multiply(Polynom_able p1) method: 
