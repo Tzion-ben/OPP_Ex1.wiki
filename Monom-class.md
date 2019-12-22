@@ -1,4 +1,3 @@
-# 1. Monom class
 This class represents a simple "Monom" of shape a * x^b, a is a real number and b is an integer (summed a none negative). The class implements the interface function and support simple operations as: construction, value at x, derivative, add and multiply.
 
 ##  Explanation of the Methods:
