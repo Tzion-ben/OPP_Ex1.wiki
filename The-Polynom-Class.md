@@ -1,7 +1,7 @@
-_This class represents a Polynom with add, multiply functionality, it also support the following:
-1. Riemann's Integral.
-2. Finding a numerical value between two values (currently support root only f(x)=0).
-3. Derivative This class is based on the Monom class._
+_This class represents a Polynom with add, multiply functionality, it also support the following:_
+_1. Riemann's Integral._
+_2. Finding a numerical value between two values (currently support root only f(x)=0)._
+_3. Derivative This class is based on the Monom class._
 
 ##  Explanation of the Methods:
 - The Polynom contractor: is creating a ZERE polynom
