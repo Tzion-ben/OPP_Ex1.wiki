@@ -1,3 +1,5 @@
+_This class make the following operations on functions: addition, subtracting , multiplying, finding the maximum function between the functions, finding the minimum function between the functions, and the last oparation it's make a composition between functions. The minimum and the maximum is deppend on the value at giving x to the function. This class is based on the Monom and Polynom classes._
+
 ## Explanation of the Methods:
 The f(double x) method: is will calculate the f of the complex function at x that will gave to it in different oparation, depend on what oparation sented to it, or what oparation is in the function already.
 The function initFromString method: is working on the given string and splitting him to the contractors and build a complex function object recursively.
