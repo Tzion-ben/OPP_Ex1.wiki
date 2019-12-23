@@ -1,5 +1,10 @@
-# [1. Monom class](https://github.com/Tzion-ben/OPP_Ex1/wiki/Monom-class)
-This class represents a simple "Monom" of shape a * x^b, a is a real number and b is an integer (summed a none negative). The class implements the interface function and support simple operations as: construction, value at x, derivative, add and multiply.
+# This project includes the classes below:
+
+1. A class of monom that represents a Monomial of shape a * x^b, a is a real number and b is an integer (summed a none negative) for more information :[Monom class](https://github.com/Tzion-ben/OPP_Ex1/wiki/Monom-class)
+
+
+A class of polynom that based on the monom, a class of complex functions that based on the polynom and represents a, and a class og GUI the draw all the functions
+
 
 # [2. The Polynom Class](https://github.com/Tzion-ben/OPP_Ex1/wiki/2.-The-Polynom-Class)
 This class represents a Polynom with add, multiply functionality, it also support the following:
