@@ -6,4 +6,4 @@ _This class drawing a Coordinate System of a giving functions , it also support 
 -The drawFunctions method: is drawing the functions from the arrayList in the GUI by parameters that it's gut for the canvas size, resolution and the range of x axis and y axis.
 - The  drawFunctions(String json_file) method: is  is create a txt file and saving file the all functions from the functionList.
 -The drawFunctions method: is drawing the functions from the arrayList in the GUI by parameters that it's gut from JSOM file, and if the file was worng or not exist it will drawing with some default parameters.
-- The countoingParenthesis method: is counting if the numbers of parenthesis(scoops) at the string is correct or not.
+- The countoingParenthesis method: is counting if the numbers of parenthesis (scoops) at the string is correct or not.
