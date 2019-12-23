@@ -3,14 +3,8 @@ _This project includes the classes below:_
 
 1. A class of monom that represents a Monomial of shape a * x^b, a is a real number and b is an integer (summed a none negative), for more information :[Monom class](https://github.com/Tzion-ben/OPP_Ex1/wiki/Monom-class)
 
+2. A class of polynom that based on the monom class, and represents a Polynomial ,for more information click:[Polynom Class](https://github.com/Tzion-ben/OPP_Ex1/wiki/Polynom-Class)
 
-2. A class of polynom that based on the monom class, and represents a Polynomial ,for more information click:
-[The Polynom Class](https://github.com/Tzion-ben/OPP_Ex1/wiki/2.Polynom-Class)
+3. A class of Complex Function based on the polynom class and represents a different operations on between functions, for more information click:[Complex Function Class](https://github.com/Tzion-ben/OPP_Ex1/wiki/Complex-Function-Class)
 
-
-3. A class of Complex Function based on the polynom class and represents a different operations on between functions, for more information click: [Complex Function Class](https://github.com/Tzion-ben/OPP_Ex1/wiki/Complex-Function-Class)
-
-
-4. A Functions GUI class, drawing all the functions from the collection, for more information cleck:
-[Functions GUI class:](https://github.com/Tzion-ben/OPP_Ex1/wiki/4.Functions-GUI-class:)
-
+4. A Functions GUI class, drawing all the functions from the collection, for more information cleck:[Functions GUI class](https://github.com/Tzion-ben/OPP_Ex1/wiki/Functions-GUI-class:)
