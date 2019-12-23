@@ -1,4 +1,5 @@
-# This project includes the classes below:
+## This project is about drawing a functions at the GUI.
+This project includes the classes below:
 
 1. A class of monom that represents a Monomial of shape a * x^b, a is a real number and b is an integer (summed a none negative) for more information :[Monom class](https://github.com/Tzion-ben/OPP_Ex1/wiki/Monom-class)
 
