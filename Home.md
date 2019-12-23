@@ -11,5 +11,6 @@ _This project includes the classes below:_
 3. A class of Complex Function based on the polynom class and represents a different operations on between functions, for more information click: [Complex Function Class](https://github.com/Tzion-ben/OPP_Ex1/wiki/The-Complex-Function-Class)
 
 
-# [4. The Functions GUI class:](https://github.com/Tzion-ben/OPP_Ex1/wiki/4.-The-Functions-GUI-class:)
-This class drawing a Coordinate System of a giving functions , it also support a 3 other operations and they: read functions from a file to functions collection and draw them, save functions to file from the functions collection, and drawing the functions with a parameters for the GUI from JSON file.
+4. A Functions GUI class, drawing all the functions from the collection, for more information cleck:
+[Functions GUI class:](https://github.com/Tzion-ben/OPP_Ex1/wiki/4.-The-Functions-GUI-class:)
+
